@@ -20,14 +20,14 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     <TiltCard maxTilt={2.5} className="h-full">
       <article className="glass-panel group flex h-full flex-col overflow-hidden p-6 sm:p-8">
         <span className="work-index pointer-events-none absolute -right-2 top-6 select-none">
-          0{index + 1}
+          {String(index + 1).padStart(2, "0")}
         </span>
 
         <div className="relative z-10 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full bg-accent-cyan" />
             <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-ink-muted">
-              Case file 0{index + 1}
+              Case file {String(index + 1).padStart(2, "0")}
             </p>
           </div>
           {project.featured && (
@@ -122,7 +122,7 @@ function AdditionalProject({
           <div className="flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full bg-accent-cyan" />
             <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-ink-muted">
-              Case file 0{index + 1} · Additional work
+              Case file {String(index + 1).padStart(2, "0")} · Additional work
             </p>
           </div>
           <p className="mt-8 font-mono text-[9px] uppercase tracking-[0.13em] text-accent-purple">
@@ -154,11 +154,22 @@ function AdditionalProject({
           <p className="mt-6 text-sm leading-relaxed text-ink-secondary sm:text-base">
             {project.description}
           </p>
+          {project.references?.map((reference) => (
+            <a
+              key={reference.url}
+              href={reference.url}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="mt-4 block text-sm text-accent-cyan underline underline-offset-4 hover:text-ink-primary"
+            >
+              {reference.title}
+            </a>
+          ))}
         </div>
 
         <div className="border-t border-border/15 pt-7 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
           <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-ink-muted">
-            Delivery notes
+            Build notes
           </p>
           <ul className="mt-5 space-y-3">
             {project.highlights.map((point, itemIndex) => (
@@ -191,7 +202,7 @@ export default function Projects() {
         <SectionHeading
           eyebrow="03 / Featured projects"
           title="Selected for technical depth, not total count."
-          subtitle={`${projectPortfolio.showcased} representative builds from ${projectPortfolio.totalDelivered}+ delivered projects. This view keeps the strongest backend, cloud, and applied-AI work in focus.`}
+          subtitle={`${projectPortfolio.showcased} selected builds from ${projectPortfolio.totalProjects}+ projects and research explorations across backend systems, cloud delivery and applied AI.`}
         />
 
         <Reveal
@@ -208,7 +219,7 @@ export default function Projects() {
           </div>
           <p className="font-mono text-[9px] uppercase tracking-[0.13em] text-ink-muted">
             0{featuredProjects.length} featured /{" "}
-            {projectPortfolio.totalDelivered}+ delivered
+            {projectPortfolio.totalProjects}+ projects and research
           </p>
         </Reveal>
 
@@ -224,10 +235,10 @@ export default function Projects() {
           <div className="mt-16">
             <Reveal direction="up" className="mb-6">
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-accent-purple">
-                Additional shipped work
+                Additional projects and research
               </p>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-secondary">
-                More end-to-end product delivery beyond the featured set.
+                Product builds, hackathon work and independent research explorations beyond the featured set.
               </p>
             </Reveal>
 

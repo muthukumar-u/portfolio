@@ -51,11 +51,14 @@ export const skillCategories: SkillCategory[] = [
     summary:
       "Supporting frontend and ML capability to carry backend systems into complete product experiences.",
     proof:
-      "Integrated model inference, computer vision, OCR, dashboards, and real-time product flows.",
+      "Integrated model inference, vision, OCR and real-time product flows; explored agent orchestration and LLM evaluation in independent projects.",
     skills: [
       "Python", "FastAPI", "scikit-learn", "pandas", "KNN", "Decision Trees",
       "AdaBoost", "OpenCV", "OCR", "React", "TypeScript", "JavaScript",
       "Redux-Saga",
+      "Agentic development", "Agent orchestration", "LLM evaluation",
+      "Linear algebra fundamentals", "Calculus fundamentals",
+      "Probability and statistics fundamentals",
     ],
   },
 ];

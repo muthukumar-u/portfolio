@@ -2,19 +2,18 @@ import type { ExperienceEntry } from "@/types";
 
 export const experienceEntries: ExperienceEntry[] = [
   {
-    id: "nelsonin-llc-sde",
+    id: "nelsonin-sde",
     role: "Software Development Engineer",
-    company: "Nelsonin Research LLC",
-    duration: "Jun 2024 — Present",
+    company: "Nelsonin Research",
+    duration: "Jun 2024 — Oct 2026",
     mode: "Remote",
-    current: true,
     summary:
-      "Delivering backend and cloud systems for healthcare, AI, and SaaS products while collaborating directly with founding engineers.",
+      "Delivered backend and cloud systems for healthcare, AI, and SaaS products while collaborating directly with founding engineers.",
     contributions: [
-      "Own the path from requirements and low-level design through Golang implementation, data workflows, cloud deployment, monitoring, and maintenance",
-      "Design APIs, authentication/RBAC, concurrent workflows, service boundaries, and real-time REST/gRPC/SSE integrations",
-      "Provision and operate AWS environments with Terraform, Docker, automated CI/CD, Prometheus, and structured logging",
-      "Connect applied ML components to product workflows using scikit-learn, OpenCV, OCR, FastAPI, and supporting React/TypeScript interfaces",
+      "Owned the path from requirements and low-level design through Golang implementation, data workflows, cloud deployment, monitoring, and maintenance",
+      "Designed APIs, authentication/RBAC, concurrent workflows, service boundaries, and real-time REST/gRPC/SSE integrations",
+      "Provisioned and operated AWS environments with Terraform, Docker, automated CI/CD, Prometheus, and structured logging",
+      "Connected applied ML components to product workflows using scikit-learn, OpenCV, OCR, FastAPI, and supporting React/TypeScript interfaces",
     ],
     stack: ["Golang", "Python", "React", "TypeScript", "AWS", "Terraform", "Docker", "PostgreSQL", "MongoDB", "Redis", "Prometheus"],
   },
@@ -36,8 +35,8 @@ export const experienceEntries: ExperienceEntry[] = [
   {
     id: "nelsonin-intern",
     role: "Junior React Developer — Intern",
-    company: "Nelsonin Research Pvt Ltd",
-    duration: "Aug 2022 — Nov 2022",
+    company: "Nelsonin Research",
+    duration: "Aug 2022 — Oct 2022",
     mode: "Remote",
     summary:
       "Started my professional path contributing to React application development in a remote engineering team.",

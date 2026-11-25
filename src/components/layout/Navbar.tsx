@@ -109,8 +109,8 @@ export default function Navbar() {
           </button>
 
           <a
-            href="/Muthukumar_SDE_Resume_R3.docx"
-            download="Muthukumar_SDE_Resume_R3.docx"
+            href="/Muthukumar_SDE_Resume_2026.pdf"
+            download="Muthukumar_SDE_Resume_2026.pdf"
             className="hidden items-center gap-2 rounded-full bg-ink-primary px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.09em] text-base-950 transition-transform hover:-translate-y-0.5 sm:flex"
           >
             Resume <FiDownload size={13} />
@@ -151,8 +151,8 @@ export default function Navbar() {
               ))}
               <li className="mt-1 sm:hidden">
                 <a
-                  href="/Muthukumar_SDE_Resume_R3.docx"
-                  download="Muthukumar_SDE_Resume_R3.docx"
+                  href="/Muthukumar_SDE_Resume_2026.pdf"
+                  download="Muthukumar_SDE_Resume_2026.pdf"
                   className="flex items-center justify-center gap-2 rounded-xl bg-accent-cyan px-4 py-3.5 font-mono text-[10px] uppercase tracking-[0.1em] text-base-950"
                 >
                   Download SDE Resume <FiDownload size={13} />

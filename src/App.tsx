@@ -10,6 +10,7 @@ import Skills from "@/components/sections/Skills";
 import Experience from "@/components/sections/Experience";
 import Projects from "@/components/sections/Projects";
 import Contact from "@/components/sections/Contact";
+import Credentials from "@/components/sections/Credentials";
 // Open Source section is built but not wired in — no data in the resume yet.
 // import OpenSource from "@/components/sections/OpenSource";
 
@@ -37,6 +38,7 @@ export default function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Credentials />
         {/* <OpenSource /> */}
         <Contact />
       </main>

@@ -91,7 +91,7 @@ export default function Skills() {
                   </div>
 
                   <div className="mt-9 border-l-2 border-accent-purple pl-5">
-                    <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-ink-muted">Evidence in shipped work</p>
+                    <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-ink-muted">Evidence in projects</p>
                     <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-primary">{activeCategory.proof}</p>
                   </div>
                 </motion.div>

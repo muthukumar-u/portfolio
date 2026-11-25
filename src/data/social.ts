@@ -1,7 +1,12 @@
-import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiCode, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import type { SocialLink } from "@/types";
 
 export const socialLinks: SocialLink[] = [
+  {
+    label: "LeetCode",
+    href: "https://leetcode.com/u/muthu-kumar-u/",
+    icon: FiCode,
+  },
   {
     label: "LinkedIn",
     href: "https://linkedin.com/in/muthukumar-u",

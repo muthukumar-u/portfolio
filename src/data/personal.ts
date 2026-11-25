@@ -45,7 +45,7 @@ export const personal = {
 
 export const stats: Stat[] = [
   { label: "Years Experience", value: "3+" },
-  { label: "Projects Delivered", value: `${projectPortfolio.totalDelivered}+` },
+  { label: "Projects and Research", value: `${projectPortfolio.totalProjects}+` },
   { label: "Engineering Layers", value: "3" },
   { label: "Primary Language", value: "Go" },
 ];

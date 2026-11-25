@@ -63,6 +63,7 @@ export interface Project {
   highlights: string[];
   stack: string[];
   link?: string;
+  references?: { title: string; url: string }[];
   featured?: boolean;
 }
 
@@ -70,7 +71,8 @@ export interface Certification {
   id: string;
   name: string;
   issuer: string;
-  date: string;
+  date?: string;
+  link?: string;
 }
 
 export interface EducationEntry {
