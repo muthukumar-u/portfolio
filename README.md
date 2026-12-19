@@ -31,6 +31,7 @@ npm run build
 Create a `.env` file from `.env.example` and configure:
 
 ```env
+VITE_RESUME_URL=https://drive.google.com/file/d/1BlmLlO8keWjeBQqh8nU1Ze5apaume5DE/view
 VITE_EMAILJS_SERVICE_ID=
 VITE_EMAILJS_TEMPLATE_ID=
 VITE_EMAILJS_PUBLIC_KEY=
@@ -38,8 +39,8 @@ VITE_EMAILJS_PUBLIC_KEY=
 
 ## Updating the Resume
 
-All resume buttons use `personal.resumeUrl` in `src/data/personal.ts` and open
-the Google Drive PDF viewer, where visitors can download the current version.
+All resume buttons use `VITE_RESUME_URL` from `.env` through `personal.resumeUrl`
+and open the Google Drive PDF viewer, where visitors can download the current version.
 Local resume copies are not included in `public/`.
 
 Keep the Drive file shared as **Anyone with the link → Viewer**, with downloads
@@ -47,8 +48,11 @@ enabled. To update the resume without redeploying the portfolio, select the
 existing PDF in Drive and choose **File information → Manage versions → Upload
 new version**. Replace the version of the existing file to preserve its link.
 
-If you create a different Drive file instead, update `personal.resumeUrl` and
-redeploy the portfolio.
+If you create a different Drive file instead, update `VITE_RESUME_URL` in `.env`
+and restart the development server. For production, set the same variable under
+**GitHub repository Settings → Secrets and variables → Actions → Variables**,
+then rebuild and redeploy. Vite embeds this public URL at build time, so changing
+the environment variable requires a new deployment.
 
 ## Deployment
 
