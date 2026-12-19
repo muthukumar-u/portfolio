@@ -11,6 +11,8 @@ export const personal = {
   locationBadge: "Tamil Nadu, India · Open to remote SDE roles",
   availability: "Open to opportunities",
   email: "muthu.in.code@gmail.com",
+  resumeUrl:
+    "https://drive.google.com/file/d/1BlmLlO8keWjeBQqh8nU1Ze5apaume5DE/view",
   phone: "+91 9361787750",
   heroRoles: [
     "Backend systems",

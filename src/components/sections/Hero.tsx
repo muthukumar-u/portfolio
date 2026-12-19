@@ -134,8 +134,8 @@ export default function Hero() {
                 </MagneticButton>
 
                 <Button
-                  href="/Muthukumar_SDE_Resume_2026.pdf"
-                  download="Muthukumar_SDE_Resume_2026.pdf"
+                  href={personal.resumeUrl}
+                  external
                   variant="outline"
                   icon={<FiDownload />}
                   size="lg"

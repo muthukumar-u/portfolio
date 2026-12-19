@@ -34,8 +34,9 @@ export default function Footer() {
               </a>
             ))}
             <a
-              href="/Muthukumar_SDE_Resume_2026.pdf"
-              download="Muthukumar_SDE_Resume_2026.pdf"
+              href={personal.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-full border border-border/20 px-4 py-2 font-mono text-[9px] uppercase tracking-[0.1em] text-ink-secondary transition-colors hover:border-accent-cyan/45 hover:text-ink-primary"
             >
               Resume <FiDownload size={11} />

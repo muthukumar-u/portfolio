@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { FiDownload, FiMenu, FiMoon, FiSun, FiX } from "react-icons/fi";
-import { navLinks } from "@/data/personal";
+import { navLinks, personal } from "@/data/personal";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { scrollToSection } from "@/lib/lenis";
 import { cn } from "@/lib/utils";
@@ -109,8 +109,9 @@ export default function Navbar() {
           </button>
 
           <a
-            href="/Muthukumar_SDE_Resume_2026.pdf"
-            download="Muthukumar_SDE_Resume_2026.pdf"
+            href={personal.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden items-center gap-2 rounded-full bg-ink-primary px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.09em] text-base-950 transition-transform hover:-translate-y-0.5 sm:flex"
           >
             Resume <FiDownload size={13} />
@@ -151,11 +152,13 @@ export default function Navbar() {
               ))}
               <li className="mt-1 sm:hidden">
                 <a
-                  href="/Muthukumar_SDE_Resume_2026.pdf"
-                  download="Muthukumar_SDE_Resume_2026.pdf"
+                  href={personal.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
                   className="flex items-center justify-center gap-2 rounded-xl bg-accent-cyan px-4 py-3.5 font-mono text-[10px] uppercase tracking-[0.1em] text-base-950"
                 >
-                  Download SDE Resume <FiDownload size={13} />
+                  View SDE Resume <FiDownload size={13} />
                 </a>
               </li>
             </ul>
